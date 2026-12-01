@@ -6,7 +6,7 @@
   "workspaceFolder": "/workspace",
   "features": {
     "ghcr.io/devcontainers/features/node:2.1.2": {
-      "version": "26.13.1"
+      "version": "26.14.0"
     }
   },
   "postCreateCommand": "/bin/bash .devcontainer/init.sh",

@@ -39,7 +39,7 @@
     "eslint-plugin-vue": "10.14.0",
     "globals": "17.15.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.1",
     "postcss": "8.5.35",
     "postcss-html": "2.0.1",
     "postcss-sort-media-queries": "6.7.2",

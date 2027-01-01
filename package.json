@@ -54,7 +54,7 @@
     "tailwindcss": "3.4.19",
     "typescript": "5.9.3",
     "vite": "8.4.6",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.5"
   },
   "lint-staged": {
     "*.{ts,vue}": "pnpm lint:script",
